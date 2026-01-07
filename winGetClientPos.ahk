@@ -1,4 +1,5 @@
-﻿;==============================================================
+﻿#Requires AutoHotkey v1.1.03+
+;==============================================================
 ; winGetClientPos — Gets a window’s client-area position and size in screen coordinates
 ;
 ; GitHub: https://github.com/SevenKeyboard/win-get-client-pos
